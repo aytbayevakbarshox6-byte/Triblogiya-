@@ -1,0 +1,1531 @@
+BOSQICH 1 | SAVOL 1: Betuxtov dvigatelning mumkin emasligini birinchi marta kim ishqalanish asosida isbotlagan?
+A) Leonardo da Vinchi
+B) Galiley
+C) Sharl Kulon
+D) Aristotel Tramp Abama
+TOʻGʻRI JAVOB: Leonardo da Vinchi
+
+BOSQICH 1 | SAVOL 2: Texnikada foydalanilayotgan energiyaning qariyb necha foizi ishqalanishga sarf bo'ladi?
+A) 30-40 %
+B) 5-10 %
+C) 60-70 %
+D) 90-100 %
+TOʻGʻRI JAVOB: 30-40 %
+
+BOSQICH 1 | SAVOL 3: Mashina va mexanizmlarning ishdan chiqishining 80-90 % sababi nima?
+A) Ishqalanish natijasidagi yeyilish
+B) Harorat oshishi
+C) Moy yetishmasligi
+D) Materialning past sifatidan tayyorlangani uchun
+TOʻGʻRI JAVOB: Ishqalanish natijasidagi yeyilish
+
+BOSQICH 1 | SAVOL 4: "Tribologiya" so'zi qaysi yunoncha so'zlardan tashkil topgan va nimani anglatadi?
+A) Tribos + Logos = Ishqalanish haqidagi fan
+B) Tribos + Techn? = Ishqalanish texnikasi
+C) Tribos + Physika = Ishqalanish fizikasi
+D) Tribos + Chimia = Ishqalanish kimyosi haqidagi fan
+TOʻGʻRI JAVOB: Tribos + Logos = Ishqalanish haqidagi fan
+
+BOSQICH 1 | SAVOL 5: Tribotexnika nimani o'rganadi?
+A) Qattiq jismlar o'zaro harakatlangandagi ishqalanish, yeyilish va moylashning barcha masalalarini
+B) Faqat moylash jarayonlarini materialning past sifatidan tayyorlangani uchun
+C) Faqat yeyilishni
+D) Faqat podshipniklarni
+TOʻGʻRI JAVOB: Qattiq jismlar o'zaro harakatlangandagi ishqalanish, yeyilish va moylashning barcha masalalarini
+
+BOSQICH 1 | SAVOL 6: Tribokimyo nimani o'rganadi?
+A) Ishqalanishdagi kimyoviy reaksiyalar va faol moddalarning ta'sirini
+B) Sirtlarning fizik xossalarini
+C) Mexanik energiya tarqalishini
+D) Moylash qatlamining qalinligini, chegaraviy moylash, yarim suyuq, to'la moylash
+TOʻGʻRI JAVOB: Ishqalanishdagi kimyoviy reaksiyalar va faol moddalarning ta'sirini
+
+BOSQICH 1 | SAVOL 7: Tribofizika qaysi jihatlarni o'rganadi?
+A) O'zaro tutashuvchi sirtlarning fizik ta'sirlashuvini
+B) Kimyoviy parchalanishni
+C) Gidrodinamik tenglamalarni
+D) Impuls tarqalishini va yorug'lik tarqalish tezliklarini
+TOʻGʻRI JAVOB: O'zaro tutashuvchi sirtlarning fizik ta'sirlashuvini
+
+BOSQICH 1 | SAVOL 8: Tribomexanika nimani o'rganadi?
+A) Energiya va impuls tarqalishi, reversiv ishqalanish, gidrodinamika tenglamalari va boshqalarni
+B) Moylash materiallarining kimyoviy tarkibini
+C) Sirtlarning mikrogeometriyasini
+D) Faqat podshipniklar konstruksiyasini va shkiv kulachoklarini bilan birga tishli ilashmalarni uzatilishi
+TOʻGʻRI JAVOB: Energiya va impuls tarqalishi, reversiv ishqalanish, gidrodinamika tenglamalari va boshqalarni
+
+BOSQICH 1 | SAVOL 9: Sirt g'adir-budurligining o'rtacha arifmetik qiymati qanday belgilanadi?
+A) Ra
+B) Rz
+C) Rmax
+D) S
+TOʻGʻRI JAVOB: Ra
+
+BOSQICH 1 | SAVOL 10: Rz parametri qanday hisoblanadi?
+A) 10 nuqtadan 5 eng baland + 5 eng past nuqtaning o'rtacha balandligi
+B) Maksimal balandlik farqi
+C) O'rtacha qadam
+D) Nisbiy tayanch uzunligi bo'yicha 20 ta nuqtadan 15 eng baland + 15 eng past nuqtaning o'rtacha balandligi
+TOʻGʻRI JAVOB: 10 nuqtadan 5 eng baland + 5 eng past nuqtaning o'rtacha balandligi
+
+BOSQICH 1 | SAVOL 11: Keskichlar bilan ishlov berilgan sirtlar odatda qaysi sinf g'adir-budurlikka ega bo'ladi?
+A) VII-VIII sinf
+B) III-IV sinf
+C) IX-X sinf
+D) XI-XII sinf
+TOʻGʻRI JAVOB: VII-VIII sinf
+
+BOSQICH 1 | SAVOL 12: Jilvirlash natijasida sirt qaysi sinf g'adir-budurlikka erishadi?
+A) IX-X sinf
+B) V-VI sinf
+C) VII-VIII sinf
+D) XI-XIV sinf
+TOʻGʻRI JAVOB: IX-X sinf
+
+BOSQICH 1 | SAVOL 13: Har qanday detal yuzasi qanday uchta asosiy qismdan iborat?
+A) Makroog'ish, to'lqinsimonlik, g'adir-budirlik
+B) Nominal, kontur, haqiqiy
+C) Ra, Rz, Rmax
+D) Bo'ylama, ko'ndalang, darzlik, yonbosh hamda tozalik bo'yicha
+TOʻGʻRI JAVOB: Makroog'ish, to'lqinsimonlik, g'adir-budirlik
+
+BOSQICH 1 | SAVOL 14: Ishqalanish asosan qaysi qism hisobiga sodir bo'ladi?
+A) Sirt g'adir-budirliklari
+B) Makroog'ish
+C) To'lqinsimonlik
+D) Nominal yuza
+TOʻGʻRI JAVOB: Sirt g'adir-budirliklari
+
+BOSQICH 1 | SAVOL 15: Ra parametri nimani anglatadi?
+A) G'adir-budirlikning o'rtacha arifmetik og'ishi
+B) G'adir-budirlikning maksimal balandligi bo'yicha
+C) G'adir-budirlikning o'rtacha qadami
+D) Nisbiy tayanch uzunligi
+TOʻGʻRI JAVOB: G'adir-budirlikning o'rtacha arifmetik og'ishi
+
+BOSQICH 1 | SAVOL 16: Rmax parametri nimani bildiradi?
+A) G'adir-budirlikning eng yuqori va eng past nuqtasi orasidagi masofa
+B) O'rtacha arifmetik og'ish makroog'ish, to'lqinsimonlik, g'adir-budirlik
+C) O'rtacha qadam
+D) Tayanch uzunligi
+TOʻGʻRI JAVOB: G'adir-budirlikning eng yuqori va eng past nuqtasi orasidagi masofa
+
+BOSQICH 1 | SAVOL 17: S parametri nimani anglatadi?
+A) G'adir-budirlikning o'rtacha qadami
+B) Maksimal balandlik
+C) Nisbiy tayanch uzunligi
+D) Kesim sathi to'lqinsimonlik, g'adir-budirlik
+TOʻGʻRI JAVOB: G'adir-budirlikning o'rtacha qadami
+
+BOSQICH 1 | SAVOL 18: tp parametri nima deb ataladi?
+A) G'adir-budirlikning nisbiy tayanch uzunligi
+B) G'adir-budirlikning o'rtacha qadami bo'yicha
+C) Maksimal balandlik
+D) Bazaviy uzunlik
+TOʻGʻRI JAVOB: G'adir-budirlikning nisbiy tayanch uzunligi
+
+BOSQICH 1 | SAVOL 19: Nominal tegish yuzasi (Aa) qancha foiz deb qabul qilinadi?
+A) 100 %
+B) 0,01-0,1 %
+C) 5-15 %
+D) 50 %
+TOʻGʻRI JAVOB: 100 %
+
+BOSQICH 1 | SAVOL 20: Kontur tegish yuzasi (Ac) nominal yuzaning necha foizini tashkil qiladi?
+A) 5-15 %
+B) 0,01-0,1 %
+C) 50-60 %
+D) 100 %
+TOʻGʻRI JAVOB: 5-15 %
+
+BOSQICH 2 | SAVOL 21: Haqiqiy tegish yuzasi (Ar) nominal yuzaning necha foizini tashkil qiladi?
+A) 0,01-0,1 %
+B) 100 %
+C) 5-15 %
+D) 50 %
+TOʻGʻRI JAVOB: 0,01-0,1 %
+
+BOSQICH 2 | SAVOL 22: Nominal bosim qanday hisoblanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 2 | SAVOL 23: Haqiqiy bosim (Pr) qaysi yuzaga nisbatan eng katta bo'ladi?
+A) Nominal yuzaga
+B) Haqiqiy tegish yuzasiga
+C) Kontur yuzaga
+D) Tayanch yuzasiga
+TOʻGʻRI JAVOB: Nominal yuzaga
+
+BOSQICH 2 | SAVOL 24: Ishqalanish koeffitsienti qanday formula bilan aniqlanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 2 | SAVOL 25: Molekulyar-mexanik nazariyaga ko'ra ishqalanish kuchi qanday ikkiga bo'linadi?
+A) Mexanik va molekulyar
+B) Statik va dinamik
+C) Elastik va plastik
+D) Quruq va suyuq molekulalar
+TOʻGʻRI JAVOB: Mexanik va molekulyar
+
+BOSQICH 2 | SAVOL 26: Ishqalanish koeffitsientining molekulyar qismi qanday belgilanadi?
+A) f???
+B) f???
+C) f??? + f???
+D) 
+TOʻGʻRI JAVOB: f???
+
+BOSQICH 2 | SAVOL 27: Elastik deformatsiyada yuklama (nagruzka) ortishi bilan ishqalanish koeffitsienti qanday o'zgaradi?
+A) Avval kamayadi, minimumga yetadi, keyin ortadi
+B) Doimiy ortadi
+C) Faqat kamayadi
+D) O'zgarmaydi va hosil bo'ladigan fizik-mexanik va geometrik o'zgarishlar
+TOʻGʻRI JAVOB: Avval kamayadi, minimumga yetadi, keyin ortadi
+
+BOSQICH 2 | SAVOL 28: Plastik deformatsiyada g'adir-budurlik ortishi bilan ishqalanish koeffitsienti qanday o'zgaradi?
+A) Ortadi
+B) Kamayadi
+C) Avval kamayib keyin ortadi
+D) O'zgarmaydi
+TOʻGʻRI JAVOB: Ortadi
+
+BOSQICH 2 | SAVOL 29: Materialning qattiqligi (HB) ortishi bilan ishqalanish koeffitsienti qanday o'zgaradi?
+A) Kamayadi
+B) Ortadi
+C) O'zgarmaydi
+D) Avval ortib keyin kamayadi
+TOʻGʻRI JAVOB: Kamayadi
+
+BOSQICH 2 | SAVOL 30: Ishqalanish zonasidagi harorat ortishi bilan ishqalanish koeffitsienti nimaga ega bo'ladi?
+A) Maksimumga
+B) Minimumga
+C) Nolga
+D) Doimiy qiymatga
+TOʻGʻRI JAVOB: Maksimumga
+
+BOSQICH 2 | SAVOL 31: Haroratning ortishi bilan material sirt qatlami qanday holatga keladi?
+A) Yumshaydi
+B) Qattiqlashadi
+C) O'zgarmaydi
+D) Eritiladi
+TOʻGʻRI JAVOB: Yumshaydi
+
+BOSQICH 2 | SAVOL 32: O'zaro qoplashish koeffitsienti (?) qanchalik katta bo'lsa, harorat shuncha?
+A) Ortadi
+B) Kamayadi
+C) O'zgarmaydi
+D) Nolga yaqinlashadi
+TOʻGʻRI JAVOB: Ortadi
+
+BOSQICH 2 | SAVOL 33: Sirpanish tezligi (V) ortishi bilan ishqalanish koeffitsienti qanday o'zgaradi?
+A) Ortadi va maksimumga ega bo'ladi
+B) Kamayadi
+C) Doimiy qoladi
+D) Avval kamayib keyin ortadi so'ngra suyuqlanadi
+TOʻGʻRI JAVOB: Ortadi va maksimumga ega bo'ladi
+
+BOSQICH 2 | SAVOL 34: Sirpanish tezligi ortishining asosiy sababi nima deb ko'rsatilgan?
+A) Ishqalanish zonasidagi haroratning ortishi
+B) Haqiqiy tegish yuzasining kamayishi
+C) Materialning qattiqlashishi
+D) Moylash qatlamining qalinlashishi va suyuqlanishi
+TOʻGʻRI JAVOB: Ishqalanish zonasidagi haroratning ortishi
+
+BOSQICH 2 | SAVOL 35: Yeyilish jarayonining asosiy sababi nima?
+A) Ishqalanish hisobiga hosil bo'ladigan fizik-mexanik va geometrik o'zgarishlar
+B) Faqat harorat
+C) Faqat moylashning yo'qligi
+D) Faqat materialning yumshoqligi hamda yarim suyuq, suyuq va to'la suyuq materiallar
+TOʻGʻRI JAVOB: Ishqalanish hisobiga hosil bo'ladigan fizik-mexanik va geometrik o'zgarishlar
+
+BOSQICH 2 | SAVOL 36: Materialning yeyilish qonuniyatida nechta asosiy davr ajratiladi?
+A) 3 ta
+B) 2 ta
+C) 4 ta
+D) 5 ta
+TOʻGʻRI JAVOB: 3 ta
+
+BOSQICH 2 | SAVOL 37: Ishlab moslashuv (siyqalanish) davri qanchalik sifatli o'tsa, normal yeyilish davri?
+A) Cho'ziladi
+B) Qisqaradi
+C) O'zgarmaydi
+D) To'xtaydi
+TOʻGʻRI JAVOB: Cho'ziladi
+
+BOSQICH 2 | SAVOL 38: Katastrofik yeyilish davri asosan nimaga bog'liq?
+A) Ishlash rejimi va texnik qarovga
+B) Faqat materialning qattiqligiga
+C) Faqat haroratga
+D) Faqat tezlikka
+TOʻGʻRI JAVOB: Ishlash rejimi va texnik qarovga
+
+BOSQICH 2 | SAVOL 39: Abraziv yeyilishning ikki turi qaysilar?
+A) Gazoabraziv va gidroabraziv
+B) Mexanik va molekulyar
+C) Elastik va plastik
+D) Issiq va sovuq hamda kertayib qolishlar
+TOʻGʻRI JAVOB: Gazoabraziv va gidroabraziv
+
+BOSQICH 2 | SAVOL 40: Molekulyar-mexanik yeyilishning asosiy belgisi nima?
+A) Sirtlarning ilashib (yopishib) qolishi va keyin yemirilishi
+B) Faqat qirqilish
+C) Faqat oksidlanish
+D) Faqat abraziv zarrachalar, fizik-mexanik va geometrik o'zgarishlar
+TOʻGʻRI JAVOB: Sirtlarning ilashib (yopishib) qolishi va keyin yemirilishi
+
+BOSQICH 3 | SAVOL 41: Issiqlik hisobiga yeyilish qachon kuchli bo'ladi?
+A) Katta sirpanish tezligi va yuqori bosimda
+B) Kichik tezlikda
+C) Moy ko'p bo'lganda
+D) Past haroratda ishqalanishdan material burdalanib ketadi
+TOʻGʻRI JAVOB: Katta sirpanish tezligi va yuqori bosimda
+
+BOSQICH 3 | SAVOL 42: Toliqib yeyilish jarayonining birinchi bosqichi nima?
+A) Sirt g'adir-budirliklarida darz hosil bo'lishi
+B) Darzlar kengayishi
+C) Zarrachalar ajralishi
+D) O'yiqchalar paydo bo'lishi va shina bosimini tushib ketishiga sabab bo'ladi
+E) Materialning yeyilishga bardoshliligi qaysi ko'rsatkichga teskari proportsional?
+F) Yeyilish tezligiga
+G) Qattiqligiga
+H) Haroratga
+I) Tezlikka va tezlanishga
+TOʻGʻRI JAVOB: Sirt g'adir-budirliklarida darz hosil bo'lishi | Yeyilish tezligiga
+DIQQAT: Tekshirish kerak: 2 ta toʻgʻri javob belgisi bor; 9 ta variant bor (odatda 4 ta)
+
+BOSQICH 3 | SAVOL 43: Mikroqirqilish yeyilishining asosiy sababi nima?
+A) Abraziv zarrachalarning botib kirishi
+B) Yuqori harorat
+C) Molekulyar yopishish
+D) Oksid parda hosil bo'lishi va tirsakli val yeyiladi
+TOʻGʻRI JAVOB: Abraziv zarrachalarning botib kirishi
+
+BOSQICH 3 | SAVOL 44: Ezilish yeyilishi ko'proq qaysi detallarda uchraydi?
+A) Rezba birikmalar va qo'zg'almas birikmalarda
+B) Sirpanuvchi podshipniklarda
+C) Silindr-plunjer juftligida
+D) Tishli uzatma detallarida moylarning ezilishi hisobiga
+TOʻGʻRI JAVOB: Rezba birikmalar va qo'zg'almas birikmalarda
+
+BOSQICH 3 | SAVOL 45: Uvalanish yeyilishi eng ko'p qayerda kuzatiladi?
+A) Sharikli va rolikli podshipniklarda
+B) Silindr devorlarida
+C) Rezba yuzalarida
+D) Valli podshipniklarda moylarning ezilishi
+TOʻGʻRI JAVOB: Sharikli va rolikli podshipniklarda
+
+BOSQICH 3 | SAVOL 46: Uvalanishdan oldin materialda nima paydo bo'ladi?
+A) Darzlar (mikro yoriqlar)
+B) Oksid parda
+C) Moy qatlami
+D) Abraziv zarrachalar va suvlar
+TOʻGʻRI JAVOB: Darzlar (mikro yoriqlar)
+
+BOSQICH 3 | SAVOL 47: Ishqalanishning mexanik nazariyasi asosida nima tadqiq qilinadi?
+A) Tutash sirtlarning g'adir-budurligining o'zaro ta'siri
+B) Molekulalar o'zaro ta'siri
+C) Issiqlik energiyasining ajralishi
+D) Magnit maydonning ta'sirida elektr tokini ishlab chiqadi
+TOʻGʻRI JAVOB: Tutash sirtlarning g'adir-budurligining o'zaro ta'siri
+
+BOSQICH 3 | SAVOL 48: 1699-yilda Amonton tomonidan kashf etilgan qonuniyat quyidagicha ifodalanadi:
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 3 | SAVOL 49: Ishqalanishning molekulyar nazariyasi qachon yaratilgan?
+A) 1929 yil
+B) 1699 yil
+C) 1943 yil
+D) 1952 yil
+TOʻGʻRI JAVOB: 1929 yil
+
+BOSQICH 3 | SAVOL 50: B.V. Deryagin qaysi yilda molekulyar nazariyani to'liq rivojlantirgan?
+A) 1943 yil
+B) 1929 yil
+C) 1952 yil
+D) 1960 yil
+TOʻGʻRI JAVOB: 1943 yil
+
+BOSQICH 3 | SAVOL 51: Molekulyar nazariyada ishqalanish kuchi quyidagi formula bilan ifodalanadi:
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 3 | SAVOL 52: Ishqalanishning molekulyar-mexanik nazariyasi kimlar tomonidan XX asr o'rtalarida yaratilgan?
+A) I.V. Kragelskiy va Bouden-Teybor
+B) Amonton va Tomlinson
+C) B.V. Deryagin va A.D. Dubininneger
+D) Tomlinson va Dubinin
+TOʻGʻRI JAVOB: I.V. Kragelskiy va Bouden-Teybor
+
+BOSQICH 3 | SAVOL 53: Kragelskiy taklif qilgan ishqalanish koeffitsienti formulasi qaysi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 3 | SAVOL 54: Juda silliq sirtlarda qaysi omil ustunlik qiladi?
+A) Molekulyar omillar
+B) Mexanik omillar
+C) Termodinamik omillar
+D) Elektr omillari
+TOʻGʻRI JAVOB: Molekulyar omillar
+
+BOSQICH 3 | SAVOL 55: Energetik nazariyada ishqalanish kuchi bajaradigan ish qayerga sarflanadi?
+A) Ichki energiya o'zgarishiga va issiqlikka
+B) Faqat issiqlikka
+C) Faqat mexanik energiyaga
+D) Magnit maydon hosil qilishga hisobiga elektr ishlab chiqaradi
+TOʻGʻRI JAVOB: Ichki energiya o'zgarishiga va issiqlikka
+
+BOSQICH 3 | SAVOL 56: Energetik nazariyada asosiy tenglama qaysi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 3 | SAVOL 57: G'adir-budurlik ko'p bo'lganda qaysi omil ustun bo'ladi?
+A) Mexanik omillar
+B) Molekulyar omillar
+C) Energetik omillar
+D) Har ikkalasi teng
+TOʻGʻRI JAVOB: Mexanik omillar
+
+BOSQICH 3 | SAVOL 58: Ishqalanish koeffitsienti (f) qanday aniqlanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 3 | SAVOL 59: Quyidagilardan qaysi biri ishqalanishning eng qadimgi nazariyasi hisoblanadi?
+A) Mexanik nazariya
+B) Energetik nazariya
+C) Molekulyar-mexanik nazariya
+D) Molekulyar nazariya
+TOʻGʻRI JAVOB: Mexanik nazariya
+
+BOSQICH 3 | SAVOL 60: Ishqalanish jarayonida energiyaning asosiy qismi nimaga aylanadi?
+A) Issiqlikka
+B) Mexanik energiyaga
+C) Elektr energiyasiga
+D) Potensial energiyaga
+TOʻGʻRI JAVOB: Issiqlikka
+
+BOSQICH 4 | SAVOL 61: Chiziqli yeyilish miqdori qanday aniqlanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 4 | SAVOL 62: Yeyilish tezligi qaysi birlikda o'lchanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 4 | SAVOL 63: Yeyilish jadalligi (surati) qanday hisoblanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 4 | SAVOL 64: Yeyilish tezligi va jadalligi materialning qattiqligiga qanday bog'liq?
+A) Teskari proporsional
+B) To'g'ri proporsional
+C) Bog'liq emas
+D) Kvadratik bog'liqlik hisobiga
+TOʻGʻRI JAVOB: Teskari proporsional
+
+BOSQICH 4 | SAVOL 65: Yeyilishga bardoshlilik qanday ifodalanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 4 | SAVOL 66: Moysiz ishqalanishda yeyilish qanday bo'ladi?
+A) Moyli ishqalanishga nisbatan bir necha barobar yuqori
+B) Moyli ishqalanishga nisbatan bir necha barobar kam bo'ladi
+C) Moyli ishqalanish bilan bir xil
+D) Moy ishlatilmaganda yeyilish bo'lmaydi
+TOʻGʻRI JAVOB: Moyli ishqalanishga nisbatan bir necha barobar yuqori
+
+BOSQICH 4 | SAVOL 67: Normal yuklama ortishi yeyilishga qanday ta'sir qiladi?
+A) Yeyilishni to'g'ri proporsional oshiradi
+B) Yeyilishni kamaytiradi
+C) Yeyilishga ta'sir qilmaydi va bosim orqali namoyon bo'ladi
+D) Yeyilishni teskari proporsional oshiradi
+TOʻGʻRI JAVOB: Yeyilishni to'g'ri proporsional oshiradi
+
+BOSQICH 4 | SAVOL 68: Ishlab moslashuv davrida yeyilish qanday bo'ladi?
+A) Eng yuqori
+B) Eng past
+C) O'rtacha
+D) Nolga teng
+TOʻGʻRI JAVOB: Eng yuqori
+
+BOSQICH 4 | SAVOL 69: Chuyanlarda eng kam yeyilish qachon kuzatiladi?
+A) Ugerod sharsimon shaklda bo'lganda
+B) Ugerod lamellar shaklda bo'lganda hosil bo'ladi
+C) Ugerod yo'q bo'lganda
+D) Ugerod grafit shaklda bo'lganda
+TOʻGʻRI JAVOB: Ugerod sharsimon shaklda bo'lganda
+
+BOSQICH 4 | SAVOL 70: Harakat tezligi ortishi yeyilishga qanday ta'sir qiladi?
+A) Harorat ortishi orqali yeyilishni oshiradi
+B) Yeyilishni kamaytiradi
+C) Ta'sir qilmaydi
+D) Faqat moyli ishqalanishda ta'sir qiladi va kamayadi
+TOʻGʻRI JAVOB: Harorat ortishi orqali yeyilishni oshiradi
+
+BOSQICH 4 | SAVOL 71: Mexanik yeyilish guruhiga qaysi turlar kiradi?
+A) Ezilish, yedirilish, toliqib yemirilish
+B) Faqat oksidlovchi yeyilish
+C) Faqat korroziya
+D) Faqat kavitasiya hisobiga elektr energiyasi ishlab chiqadi
+TOʻGʻRI JAVOB: Ezilish, yedirilish, toliqib yemirilish
+
+BOSQICH 4 | SAVOL 72: Yeyilish jarayonida metall yuzasida qanday jarayon takrorlanib turadi?
+A) Oksid parda hosil bo'lib, yemirilib, yana yangi qatlam ochilishi
+B) Faqat qizish
+C) Faqat sovishi
+D) Magnitlanishi kavitasiya hisobiga elektr energiyasi ishlab chiqadi
+TOʻGʻRI JAVOB: Oksid parda hosil bo'lib, yemirilib, yana yangi qatlam ochilishi
+
+BOSQICH 4 | SAVOL 73: Yeyilishning eng ko'p uchraydigan sababi nima deyilgan?
+A) Jarayonlardan birortasi doim ustun bo'lib, yetakchi jarayonga aylanadi
+B) Faqat harorat
+C) Faqat moyning yo'qligi
+D) Faqat abraziv zarralar, moyning yo'qligi, harorat ortishi bilan bog'liq jarayonlar
+TOʻGʻRI JAVOB: Jarayonlardan birortasi doim ustun bo'lib, yetakchi jarayonga aylanadi
+
+BOSQICH 4 | SAVOL 74: Transport vositalarining butun xizmat muddati qaysi detallarga bog'liq?
+A) Eng tez yeyiladigan detallarning resursiga
+B) Eng qattiq detallarga
+C) Faqat dvigatelga
+D) Faqat shassiga va kardan vallarini aylanish tezligiga
+TOʻGʻRI JAVOB: Eng tez yeyiladigan detallarning resursiga
+
+BOSQICH 4 | SAVOL 75: Yeyilma deganda nimaga aytiladi?
+A) Ishqalanuvchi sirt parametrlari va deformatsiya jarayonida o'zgarishiga
+B) Faqat detallarning massasi kamayishiga elektr energiyasi ishlab chiqarishiga
+C) Faqat hajmning oshishiga
+D) Faqat harorat o'zgarishiga
+TOʻGʻRI JAVOB: Ishqalanuvchi sirt parametrlari va deformatsiya jarayonida o'zgarishiga
+
+BOSQICH 4 | SAVOL 76: Halqaro standartlarda yeyilish miqdori sifatida qaysi tur qabul qilingan?
+A) Chiziqli yeyilma
+B) Massali yeyilma
+C) Hajmli yeyilma
+D) Sirt g'adir-budurlik yeyilmasi
+TOʻGʻRI JAVOB: Chiziqli yeyilma
+
+BOSQICH 4 | SAVOL 77: Chiziqli yeyilma qaysi yo'nalishda o'lchanadi?
+A) Kuch yo'nalishiga perpendikulyar
+B) Kuch yo'nalishi bo'yicha
+C) Ishqalanish yo'nalishi bo'yicha olinadi
+D) Har qanday yo'nalishda
+TOʻGʻRI JAVOB: Kuch yo'nalishiga perpendikulyar
+
+BOSQICH 4 | SAVOL 78: Massali yeyilma qanday aniqlanadi?
+A) Ajralib chiqqan zarrachalar massasi orqali
+B) O'lchamlar farqi orqali
+C) Hajm o'zgarishi orqali
+D) Profilogramma orqali suyuqlikni sizib chiqishi hisobiga
+TOʻGʻRI JAVOB: Ajralib chiqqan zarrachalar massasi orqali
+
+BOSQICH 4 | SAVOL 79: Eng oddiy va keng tarqalgan yeyilma aniqlash usuli qaysi?
+A) Mikrometrlash
+B) Radiaktiv izotoplar
+C) Siqilgan havo
+D) Spektral tahlil
+TOʻGʻRI JAVOB: Mikrometrlash
+
+BOSQICH 4 | SAVOL 80: Profilografiya usulida nima o'lchanadi?
+A) Sirt g'adir-budurlik parametrlari
+B) Massa
+C) Harorat
+D) Bosim va shina bosimi oshishiga perpendikulyar
+TOʻGʻRI JAVOB: Sirt g'adir-budurlik parametrlari
+
+BOSQICH 5 | SAVOL 81: Tortish (tarozilash) usulining asosiy printsipi nima?
+A) Massa kamayishi
+B) O'lcham o'zgarishi
+C) Hajm o'zgarishi
+D) Rang o'zgarishi
+TOʻGʻRI JAVOB: Massa kamayishi
+
+BOSQICH 5 | SAVOL 82: Radiaktiv izotoplar usulida yeyilma qayerda aniqlanadi?
+A) Moy ichidagi radiaktiv moddalar miqdori orqali
+B) Havo sarfi orqali
+C) Massa kamayishi orqali
+D) Profilogramma orqali massa kamayishi hisobiga
+TOʻGʻRI JAVOB: Moy ichidagi radiaktiv moddalar miqdori orqali
+
+BOSQICH 5 | SAVOL 83: Siqilgan havo usulida yeyilma qanday aniqlanadi?
+A) Havo sarfi vaqt bo'yicha o'zgarishi orqali
+B) Massa o'zgarishi orqali
+C) Harorat o'zgarishi orqali
+D) Rang o'zgarishi orqali oq va qora tutunning holatiga qarab
+TOʻGʻRI JAVOB: Havo sarfi vaqt bo'yicha o'zgarishi orqali
+
+BOSQICH 5 | SAVOL 84: Profilografiya usulida sinovdan oldin va keyin nima solishtiriladi?
+A) G'adir-budurlikning o'rtacha balandligi
+B) Massa
+C) Harorat
+D) Bosimdagi o'rtacha balandligi va suyuqlik sathiga qarab
+TOʻGʻRI JAVOB: G'adir-budurlikning o'rtacha balandligi
+
+BOSQICH 5 | SAVOL 85: Sun'iy kermalar usuli asosan qayerda qo'llaniladi?
+A) To'g'ridan-to'g'ri mashinada (masalan, silindr devorida)
+B) Laboratoriya sharoitida katta detallarda
+C) Faqat kichik namunalar uchun
+D) Faqat plastmassa detallardani eritib aniqlash va qoplash turiga
+TOʻGʻRI JAVOB: To'g'ridan-to'g'ri mashinada (masalan, silindr devorida)
+
+BOSQICH 5 | SAVOL 86: Dumaloq ishqalanishning asosiy belgisi nima?
+A) Tutashuv nuqtasida tezliklar miqdori va yo'nalishi bir xil
+B) Tutashuv nuqtasida tezliklar yo'nalishi qarama-qarshi bo'yicha
+C) Tezliklar faqat miqdori bir xil
+D) Tezliklar nolga teng
+TOʻGʻRI JAVOB: Tutashuv nuqtasida tezliklar miqdori va yo'nalishi bir xil
+
+BOSQICH 5 | SAVOL 87: Dumaloq ishqalanish koeffitsienti (fdum) qanday aniqlanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 5 | SAVOL 88: Haqiqiy dumaloq ishqalanishda ishqalanish koeffitsienti nimaga teng?
+A) e (ekstsentrisitet)
+B) R (radius)
+C) N (normal yuk)
+D) F? (harakatlantiruvchi kuch)
+TOʻGʻRI JAVOB: e (ekstsentrisitet)
+
+BOSQICH 5 | SAVOL 89: Dumalashga qarshilik koeffitsienti (K) qanday hisoblanadi?
+A) 
+B) 
+C) 
+D) 
+TOʻGʻRI JAVOB: 
+
+BOSQICH 5 | SAVOL 90: Dumaloq ishqalanishdagi asosiy yeyilish turi qaysi?
+A) Toliqib (charchoq) yeyilish
+B) Abraziv yeyilish
+C) Oksidlovchi yeyilish
+D) Sidirib yeyilish ortishi bilan
+TOʻGʻRI JAVOB: Toliqib (charchoq) yeyilish
+
+BOSQICH 5 | SAVOL 91: Dumaloq ishqalanishda moy mikroyoriqlarga kirib nima qiladi?
+A) Ularni kengaytiradi
+B) Ularni yopadi
+C) Ularni quritadi
+D) Ta'sir qilmasligi mumkin
+TOʻGʻRI JAVOB: Ularni kengaytiradi
+
+BOSQICH 5 | SAVOL 92: Moysiz dumaloq ishqalanishda qanday yeyilish sodir bo'ladi?
+A) Sidirib yeyilish
+B) Toliqib yeyilish
+C) Chechaksimon yeyilish
+D) Kavitasiya
+TOʻGʻRI JAVOB: Sidirib yeyilish
+
+BOSQICH 5 | SAVOL 93: Toliqib yeyilishning o'ziga xos belgilaridan biri nima?
+A) Sezilarli qoldiq deformatsiya bo'lmaydi
+B) Katta plastik deformatsiya
+C) Faqat oksid parda hosil bo'ladi
+D) Sirt silliq bo'lib qoladi va katta plastik deformatsiya
+TOʻGʻRI JAVOB: Sezilarli qoldiq deformatsiya bo'lmaydi
+
+BOSQICH 5 | SAVOL 94: Chechaksimon yeyilish (pitting) qaysi detallarda eng ko'p uchraydi?
+A) Shesternyalar, sharikli va rolikli podshipniklarda
+B) Vintlarda
+C) Porshenlarda
+D) Valda hamda Vintlarda, plastmassa detallarni ustki qismida
+TOʻGʻRI JAVOB: Shesternyalar, sharikli va rolikli podshipniklarda
+
+BOSQICH 5 | SAVOL 95: Chechaksimon yeyilishning tashqi ko'rinishi qanday?
+A) Kichik chuqurchalar va o'yiqchalar (chechak) paydo bo'ladi
+B) Sirt butunlay tekis bo'lib qoladi
+C) Faqat chiziqlar hosil bo'ladi
+D) Sirt qora rangga aylanadi va chiziqlar hosil bo'ladi hamda yeyilmaydi
+TOʻGʻRI JAVOB: Kichik chuqurchalar va o'yiqchalar (chechak) paydo bo'ladi
+
+BOSQICH 5 | SAVOL 96: O'zbekiston yozida 1 mі havoda abraziv zarralar miqdori qancha bo'lishi mumkin?
+A) 2000 mg gacha
+B) 100-300 mg
+C) 500-1000 mg
+D) 5000 mg dan ortiq
+TOʻGʻRI JAVOB: 2000 mg gacha
+
+BOSQICH 5 | SAVOL 97: Havo harorati 40-50 °C bo'lganda mashina detallarining harorati odatda qancha bo'ladi?
+A) 80-90 °C
+B) 50-60 °C
+C) 100-120 °C
+D) 150 °C
+TOʻGʻRI JAVOB: 80-90 °C
+
+BOSQICH 5 | SAVOL 98: Chang zarralarining tarkibida qaysi modda 80 % gacha bo'ladi?
+A) Kvarts va boshqa o'ta qattiq moddalar
+B) Grafit
+C) Temir oksidi
+D) Alyuminiy, qo'rg'oshin kislotasi va moy
+TOʻGʻRI JAVOB: Kvarts va boshqa o'ta qattiq moddalar
+
+BOSQICH 5 | SAVOL 99: O'zbekistonning changli sharoitida Nexia va Damas dvigatellari o'rtacha necha ming km yurgandan keyin kapital ta'mir talab qiladi?
+A) 280-400 ming km
+B) 100-200 ming km
+C) 500-600 ming km
+D) 800 ming km
+TOʻGʻRI JAVOB: 280-400 ming km
+
+BOSQICH 5 | SAVOL 100: Changsiz sharoitda bir xil dvigatellar ta'mirsiz qancha yurishi mumkin?
+A) 500-700 ming km va undan ko'p
+B) 300-400 ming km
+C) 200-300 ming km
+D) 1000 ming kmdan past masofalarda
+TOʻGʻRI JAVOB: 500-700 ming km va undan ko'p
+
+BOSQICH 6 | SAVOL 101: Dvigatelda abrazivdan eng ko'p yeyiladigan juftlik qaysi?
+A) Silindr-porshen halqalari
+B) Val-podshipnik
+C) Klapan-yo'naltirgich
+D) Karter-moy nasosi bosimida
+TOʻGʻRI JAVOB: Silindr-porshen halqalari
+
+BOSQICH 6 | SAVOL 102: Dizel yoqilg'i apparaturasida abraziv yeyilish natijasida qayerda bo'ylama tirnalishlar paydo bo'ladi?
+A) Plunjer va nasos devorlarida
+B) Forsunka korpusida
+C) Yoqilg'i bakida
+D) Filtr elementida va qog'oz bo'laklarida
+TOʻGʻRI JAVOB: Plunjer va nasos devorlarida
+
+BOSQICH 6 | SAVOL 103: Yumshoq antifriksion qatlami bo'lgan podshipniklarda abraziv zarralar asosan nimani yeyadi?
+A) Po'lat valni
+B) Qoplamani
+C) Separatorda
+D) Moyni
+TOʻGʻRI JAVOB: Po'lat valni
+
+BOSQICH 6 | SAVOL 104: Rezinali podshipniklarda abraziv zarralar po'lat valga qanday ta'sir qiladi?
+A) Faqat sayqallaydi
+B) Chuqur tirnaydi
+C) Valni sindiradi
+D) Hech qanday ta'sir qilmaydi
+TOʻGʻRI JAVOB: Faqat sayqallaydi
+
+BOSQICH 6 | SAVOL 105: Sharikli va rolikli podshipniklarning erta ishdan chiqishiga asosiy sabab nima?
+A) Korpusning yomon zichlanishi va abraziv kirishi
+B) Haddan tashqari yuk
+C) Moyning yo'qligi
+D) Haroratning pastligi va sovuqdan darz ketishi hisobiga
+TOʻGʻRI JAVOB: Korpusning yomon zichlanishi va abraziv kirishi
+
+BOSQICH 6 | SAVOL 106: Abraziv yeyilish odatda boshqa yeyilish turlariga nisbatan qanday kechadi?
+A) Ancha jadalroq
+B) Sekinroq
+C) Bir xil
+D) Faqat moy yo'q bo'lganda
+TOʻGʻRI JAVOB: Ancha jadalroq
+
+BOSQICH 6 | SAVOL 107: Abraziv zarrachaning sirtga botib kirish qobiliyati nimaga bog'liq?
+A) Qattiqlik nisbati + geometrik shakl
+B) Faqat qattiqligiga
+C) Faqat o'lchamiga
+D) Faqat harakat tezligiga
+TOʻGʻRI JAVOB: Qattiqlik nisbati + geometrik shakl
+
+BOSQICH 6 | SAVOL 108: O'tkir qirrali abraziv zarracha o'zidan qattiqroq metallga qanday kirishi mumkin?
+A) Shikastlanmasdan botib kirishi mumkin
+B) Faqat yuqori bosimda
+C) Hech qachon kira olmaydi
+D) Faqat moy yo'q bo'lganda polimerni eritadi
+TOʻGʻRI JAVOB: Shikastlanmasdan botib kirishi mumkin
+
+BOSQICH 6 | SAVOL 109: Yuqori harorat abraziv yeyilishga qanday ta'sir qiladi?
+A) Kuchaytiradi
+B) Kamaytiradi
+C) Ta'sir qilmaydi
+D) To'xtatadi
+TOʻGʻRI JAVOB: Kuchaytiradi
+
+BOSQICH 6 | SAVOL 110: Polimer materiallarda (rezina, poliuretan) abraziv qanday ta'sir qiladi?
+A) Faqat siqilish va cho'zilish hosil qiladi, mikrouzilishlar paydo qiladi
+B) Chuqur tirnaydi
+C) Polimerni eritadi
+D) Hech qanday ta'sir qilmaydi yoki polimerni eritadi
+TOʻGʻRI JAVOB: Faqat siqilish va cho'zilish hosil qiladi, mikrouzilishlar paydo qiladi
+
+BOSQICH 6 | SAVOL 111: Havo filtrlari qaysi abraziv zarralarni ushlab qoladi?
+A) Faqat yirik zarralarni
+B) Barchasini
+C) Faqat mayda zarralarni
+D) Hech qaysisini
+TOʻGʻRI JAVOB: Faqat yirik zarralarni
+
+BOSQICH 6 | SAVOL 112: Silindrga kirgan abraziv zarralarning katta qismi qayerga o'tadi?
+A) Moy bilan karterga va butun moylash tizimiga
+B) To'g'ridan egzozga
+C) Havo filtriga qaytadi
+D) Porshenga yopishib qoladi
+TOʻGʻRI JAVOB: Moy bilan karterga va butun moylash tizimiga
+
+BOSQICH 6 | SAVOL 113: Issiq iqlimda moyning qovushqoqligi qanday o'zgaradi?
+A) Kamayadi, suyuladi
+B) Oshadi
+C) O'zgarmaydi
+D) Qotib qoladi va darz ketadi
+TOʻGʻRI JAVOB: Kamayadi, suyuladi
+
+BOSQICH 6 | SAVOL 114: Germetik qismlarda issiqda nima hosil bo'ladi?
+A) Tirqishlar va kengayish
+B) Muzlash jarayonida kengayadi
+C) Qisqarish
+D) Rang o'zgarishi
+TOʻGʻRI JAVOB: Tirqishlar va kengayish
+
+BOSQICH 6 | SAVOL 115: O'zbekiston sharoitida transport vositalarining yeyilishini kamaytirishning eng dolzarb yo'li nima?
+A) Changdan samarali himoya qilish va yeyilishni oldini olish
+B) Moyni tez-tez almashtirish
+C) Faqat dvigatelni yuvish
+D) Tezlikni pasaytirish va asphalt qoplamalarni buzib tashlash orqali
+TOʻGʻRI JAVOB: Changdan samarali himoya qilish va yeyilishni oldini olish
+
+BOSQICH 6 | SAVOL 116: Dvigatelda abraziv zarralar asosan qaysi qismlarni tez yeyiltiradi?
+A) Silindr devorlari va porshen halqalari
+B) Klapan va prujinalar
+C) Radiator va filtrlar
+D) Karter va moy pompasi nasoslari tishlarini
+TOʻGʻRI JAVOB: Silindr devorlari va porshen halqalari
+
+BOSQICH 6 | SAVOL 117: Dizel yoqilg'i apparaturasida abraziv yeyilish natijasida qanday hodisa yuz beradi?
+A) Yoqilg'i oqishi va sifatsiz purkalishi
+B) Dvigatelning haddan tashqari qizishi
+C) Moyning qaynashi
+D) Klapanlarning sinishi
+TOʻGʻRI JAVOB: Yoqilg'i oqishi va sifatsiz purkalishi
+
+BOSQICH 6 | SAVOL 118: Yumshoq antifriksion qoplamali podshipniklarda abraziv zarralar nimaga botib kiradi va nima qiladi?
+A) Qoplamaga botib, valning yeyilishini tezlashtiradi
+B) Qoplamani himoya qiladi
+C) Podshipnikni qattiqlashtiradi hamda yeyilish mustaxkamlanadi
+D) Moylashni yaxshilaydi
+TOʻGʻRI JAVOB: Qoplamaga botib, valning yeyilishini tezlashtiradi
+
+BOSQICH 6 | SAVOL 119: Sharikli va rolikli podshipniklarning barvaqt ishdan chiqishiga asosiy sabab nima?
+A) Korpusning yomon zichlanishi va abraziv kirishi
+B) Moyning yomonligi
+C) Haddan tashqari tezlik
+D) Haroratning pastligi va suyuqlikning muzlamasligi
+TOʻGʻRI JAVOB: Korpusning yomon zichlanishi va abraziv kirishi
+
+BOSQICH 6 | SAVOL 120: Abraziv yeyilish qaysi iqlim sharoitida eng ko'p sodir bo'ladi?
+A) Quruq-issiq iqlimda
+B) Nam va sovuq iqlimda
+C) Tropik iqlimda
+D) Arktik iqlimda
+TOʻGʻRI JAVOB: Quruq-issiq iqlimda
+
+BOSQICH 7 | SAVOL 121: Abraziv yeyilish mexanizmi asosan nimaga bog'liq?
+A) Zarralar tabiati, shakli, o'lchami, muhit holati va sirt hossalariga
+B) Faqat zarralar soniga
+C) Faqat haroratga
+D) Moylash turiga, dvigatel kengligiga, tirsakli vallarning aylanmasligiga
+TOʻGʻRI JAVOB: Zarralar tabiati, shakli, o'lchami, muhit holati va sirt hossalariga
+
+BOSQICH 7 | SAVOL 122: Qiya zarbda yeyilish jadalligi nimaga bog'liq?
+A) Urilish burchagi o'tkir bo'lsa, jadallik ortadi
+B) Burchak katta bo'lsa, jadallik ortadi
+C) Burchak 90° bo'lsa, jadallik maksimal darajada
+D) Burchakka bog'liq emas
+TOʻGʻRI JAVOB: Urilish burchagi o'tkir bo'lsa, jadallik ortadi
+
+BOSQICH 7 | SAVOL 123: Korrozion-aktiv muhitda abraziv yeyilish qanday o'zgaradi?
+A) Korrozion-mexanik yeyilishga aylanadi
+B) Kamayadi
+C) Butunlay to'xtaydi
+D) Faqat sirtni sayqallaydi va suvlash davom etadi
+TOʻGʻRI JAVOB: Korrozion-mexanik yeyilishga aylanadi
+
+BOSQICH 7 | SAVOL 124: Abraziv yeyilish jadalligi asosan nimaga bog'liq?
+A) Ishqalanish mintaqasidagi abraziv donachalar soniga
+B) Faqat zarralar o'lchamiga
+C) Faqat muhit namligiga
+D) Yumshoq organik zarralar haroratga borganda 90° bo'lsa, jadallik maksimal
+TOʻGʻRI JAVOB: Ishqalanish mintaqasidagi abraziv donachalar soniga
+
+BOSQICH 7 | SAVOL 125: Eng katta yeyiltiruvchi ta'sir ko'rsatadigan abraziv qaysi?
+A) Qattiqligi 11-12 KPa ga yetadigan kvarts zarralari
+B) Qattiqligi 5-6 KPa bo'lgan zarralar
+C) Qattiqligi 20 KPa dan yuqori bo'lgan zarralar misolida
+D) Yumshoq organik zarralar
+TOʻGʻRI JAVOB: Qattiqligi 11-12 KPa ga yetadigan kvarts zarralari
+
+BOSQICH 7 | SAVOL 126: Abraziv zarbidan yeyilishda sirtlarda nima paydo bo'ladi?
+A) Mahalliy plastik deformatsiya natijasida chuqurchalar
+B) Faqat silliq yuza
+C) Faqat oksid parda
+D) Chiziqlar, sovuq yuzalar va issiqlikdan kengayish hodisalari
+TOʻGʻRI JAVOB: Mahalliy plastik deformatsiya natijasida chuqurchalar
+
+BOSQICH 7 | SAVOL 127: Qiya zarbdagi yeyilish jadalligi qachon maksimal bo'ladi?
+A) Burchak ma'lum optimal qiymatga yetganda (o'tkir burchakda jadallik ortadi)
+B) Burchak 90° bo'lganda
+C) Burchak 0° bo'lganda
+D) Burchakka bog'liq emas faqat tirsakli vallarni aylanish sonini oshishi bilan bog'liq jarayon
+TOʻGʻRI JAVOB: Burchak ma'lum optimal qiymatga yetganda (o'tkir burchakda jadallik ortadi)
+
+BOSQICH 7 | SAVOL 128: Korrozion-aktiv muhitda abraziv yeyilish qanday nomlanadi?
+A) Korrozion-mexanik yeyilish
+B) Oddiy abraziv yeyilish
+C) Faqat oksidlovchi yeyilish
+D) Issiqlik yeyilishi
+TOʻGʻRI JAVOB: Korrozion-mexanik yeyilish
+
+BOSQICH 7 | SAVOL 129: Ishqalanishdagi korroziyaga misol qilib nimalar keltirilgan?
+A) Havodagi zanglash, klapanlarning kuyishi, yuqori haroratli qismlarda kasmok hosil bo'lishi
+B) Faqat radiatorlarning zanglashishi
+C) Faqat akkumulyatorlar va elektr tutashmalar hamda radiatorlarning zanglashishi natijalariga bog'liq bo'ladi
+D) Faqat elektr tutashmalar
+TOʻGʻRI JAVOB: Havodagi zanglash, klapanlarning kuyishi, yuqori haroratli qismlarda kasmok hosil bo'lishi
+
+BOSQICH 7 | SAVOL 130: Issiqlikdan yeyilish qachon sodir bo'ladi?
+A) Katta sirpanish tezligi va katta solishtirma bosimda
+B) Kichik tezlik va past bosimda
+C) Faqat moyli ishqalanishda
+D) Faqat sovuq sharoitda muzlash jarayonidan o'tgandan so'ng davom etadi
+TOʻGʻRI JAVOB: Katta sirpanish tezligi va katta solishtirma bosimda
+
+BOSQICH 7 | SAVOL 131: Issiqlikdan yeyilishning asosiy natijasi nima?
+A) Metall yumshashi, katta qoldiq deformatsiya va yopishib qolish
+B) Faqat oksid parda hosil bo'lishi
+C) Faqat abraziv ta'sir kuchayishi
+D) Sirtning sovishi muzlash jarayonidan o'tgandan so'ng davom etadi
+TOʻGʻRI JAVOB: Metall yumshashi, katta qoldiq deformatsiya va yopishib qolish
+
+BOSQICH 7 | SAVOL 132: Abraziv donachalarning harakatsiz yuzaga botib qolishi qanday ataladi?
+A) Botib qolish
+B) Zarbdan yeyilish
+C) Oksidlanish
+D) Toliqish
+TOʻGʻRI JAVOB: Botib qolish
+
+BOSQICH 7 | SAVOL 133: Abraziv donachalar harakatsiz yuzaga botib qolganda qaysi jism ko'proq yeyiladi?
+A) Harakatdagi jism
+B) Harakatsiz jism
+C) Ikkalasi teng
+D) Hech biri yeyilmaydi
+TOʻGʻRI JAVOB: Harakatdagi jism
+
+BOSQICH 7 | SAVOL 134: Moylovchi materiallarning asosiy vazifalaridan biri nima?
+A) Ishqalanuvchi yuzalarni gidrodinamik bosim hisobiga bir-biridan ajratish
+B) Faqat issiqlik hosil qilish
+C) Detallarni sovutish, qizdirish va yondirishdan iborat jarayonlarni majmuasiga
+D) Faqat korroziyani kuchaytirish
+TOʻGʻRI JAVOB: Ishqalanuvchi yuzalarni gidrodinamik bosim hisobiga bir-biridan ajratish
+
+BOSQICH 7 | SAVOL 135: Moy qatlami qanday hosil bo'ladi?
+A) Ishqalanuvchi jismlar harakatida moyning yangi molekulalari ilashib olinishi orqali
+B) tashqi nasos yordamida ishqalanuvchi jismlar harakatida
+C) Faqat harorat oshishi bilan
+D) Faqat bosim oshishi bilan
+TOʻGʻRI JAVOB: Ishqalanuvchi jismlar harakatida moyning yangi molekulalari ilashib olinishi orqali
+
+BOSQICH 7 | SAVOL 136: Gidrostatik moylashda sirtlar qanday ajraladi?
+A) Tashqi bosim orqali tirqishga berilgan suyuqlik/gaz hisobiga
+B) O'z-o'zidan hosil bo'lgan bosim bilan ishlash hisobiga o'zgaradi
+C) Faqat harorat farqi bilan
+D) Faqat g'adir-budurlik bilan
+TOʻGʻRI JAVOB: Tashqi bosim orqali tirqishga berilgan suyuqlik/gaz hisobiga
+
+BOSQICH 7 | SAVOL 137: Yarim suyuq moylashda moy qatlami qancha balandlikda bo'ladi?
+A) G'adir-budurlik balandligining yarmigacha
+B) To'liq ajratmaydi
+C) To'liq ajratadi
+D) Faqat 10 % balandlikda dvigatellar ishdan chiqqanda
+TOʻGʻRI JAVOB: G'adir-budurlik balandligining yarmigacha
+
+BOSQICH 7 | SAVOL 138: Chegaraviy moylashda ishqalanish va yeyilish nimaga bog'liq?
+A) Sirt va moylovchi material hossalariga
+B) Faqat moy miqdoriga
+C) Faqat haroratga
+D) tezlikka va moylovchi material hossalariga
+TOʻGʻRI JAVOB: Sirt va moylovchi material hossalariga
+
+BOSQICH 7 | SAVOL 139: Gidrodinamik bosim qanday hosil bo'ladi?
+A) Katta tirqishdan kichik tirqishga o'tayotgan moyning tezligi oshishi orqali
+B) Moyning qaynashi orqali
+C) Faqat nasos bosimi orqali
+D) Faqat harorat farqi orqali va nasos bosimi orqali dvigatellarda ishlash jarayoni 0 ga teng bo'lsa
+TOʻGʻRI JAVOB: Katta tirqishdan kichik tirqishga o'tayotgan moyning tezligi oshishi orqali
+
+BOSQICH 7 | SAVOL 140: Moylarga qo'shiladigan antifriksion qo'shimchalar nima uchun kerak?
+A) Ishqalanish koeffitsientini kamaytirish uchun
+B) Qovushqoqlikni oshirish uchun
+C) Faqat rang berish uchun
+D) Moyni qoraytirish uchun va bosimni kuchaytirib berish uchun
+TOʻGʻRI JAVOB: Ishqalanish koeffitsientini kamaytirish uchun
+
+BOSQICH 8 | SAVOL 141: Suyuq moylar nechta asosiy guruhga bo'linadi?
+A) 3 ta
+B) 2 ta
+C) 4 ta
+D) 5 ta
+TOʻGʻRI JAVOB: 3 ta
+
+BOSQICH 8 | SAVOL 142: Transmission moylari asosan nima uchun ishlatiladi?
+A) Mexanik va gidromexanik uzatmalar (kuti, orqa ko'prik) uchun
+B) Ichki yonuv dvigatellari uchun
+C) Faqat stanoklar uchun
+D) Faqat podshipniklar uchun ichki yonuv dvigatellarda amaliy ishlarda
+TOʻGʻRI JAVOB: Mexanik va gidromexanik uzatmalar (kuti, orqa ko'prik) uchun
+
+BOSQICH 8 | SAVOL 143: Plastik (qatiq) moylarning asosiy afzalligi nima?
+A) Germetik bo'lmagan va ochiq uzellarda yaxshi turishi
+B) Faqat arzonligi
+C) Faqat suyuqligi
+D) Faqat shaffofligi moylarning asosiy afzalligi va zanglamasligi
+TOʻGʻRI JAVOB: Germetik bo'lmagan va ochiq uzellarda yaxshi turishi
+
+BOSQICH 8 | SAVOL 144: Qattiq moylovchi materiallarning issiqlikka chidamliligi qancha?
+A) 400 °C dan yuqori, ba'zilari 1100 °C gacha
+B) 0 °C dan yuqori,  100 °C gacha
+C) Faqat 200 °C gacha
+D) Haroratga chidamaydi va moy qovushqoqligi oshib boradi
+TOʻGʻRI JAVOB: 400 °C dan yuqori, ba'zilari 1100 °C gacha
+
+BOSQICH 8 | SAVOL 145: O'z-o'zini moylovchi materiallarga qaysilar kiradi?
+A) Polimerlar, metalokeramika, govakli materiallar
+B) Faqat grafit
+C) Faqat mineral moylar
+D) Faqat vodorod va mineral moylar hisobiga moylarning qovushqoqligi oshadi
+TOʻGʻRI JAVOB: Polimerlar, metalokeramika, govakli materiallar
+
+BOSQICH 8 | SAVOL 146: Qovushqoqlik qanday o'lchanadi?
+A) SantiStoks (sSt)
+B) Nyutonlarda
+C) Pascalda
+D) Graduslarda o'lchanadi
+TOʻGʻRI JAVOB: SantiStoks (sSt)
+
+BOSQICH 8 | SAVOL 147: Qovushqoqlik indeksi yuqori bo'lsa, moyning harorat o'zgarishiga chidamliligi qanday bo'ladi?
+A) Juda yuqori
+B) Juda past
+C) O'rtacha
+D) Hech qanday farq yo'q
+TOʻGʻRI JAVOB: Juda yuqori
+
+BOSQICH 8 | SAVOL 148: SAE belgisi nimani bildiradi?
+A) AQSh avtomobil muhandislari jamiyatining qovushqoqlik tasnifini
+B) Rossiya standartini
+C) Yevropa faqat qishki moylarini
+D) Faqat dizel moylarini muhandislari jamiyatining qovushqoqlik tasnifini
+TOʻGʻRI JAVOB: AQSh avtomobil muhandislari jamiyatining qovushqoqlik tasnifini
+
+BOSQICH 8 | SAVOL 149: "W" harfi moy belgilarida nimani anglatadi?
+A) Winter (qish)
+B) Water (suv)
+C) Weight (og'irlik)
+D) Warm (issiqlik)
+TOʻGʻRI JAVOB: Winter (qish)
+
+BOSQICH 8 | SAVOL 150: Motor moylari asosan qayerda qo'llaniladi?
+A) Ichki yonuv dvigatellarida
+B) Uzatmalar kutisida
+C) Stanoklarda
+D) Podshipniklarda past qismlarida
+TOʻGʻRI JAVOB: Ichki yonuv dvigatellarida
+
+BOSQICH 8 | SAVOL 151: Transmission moylarining qovushqoqlik indeksi qanday bo'ladi?
+A) Yuqori
+B) Juda past
+C) O'rtacha
+D) Nolga teng
+TOʻGʻRI JAVOB: Yuqori
+
+BOSQICH 8 | SAVOL 152: Qattiq moylovchi materiallarning ishqalanish koeffitsienti qanday?
+A) Kam
+B) Juda yuqori
+C) O'rtacha
+D) Haroratga bog'liq emas
+TOʻGʻRI JAVOB: Kam
+
+BOSQICH 8 | SAVOL 153: Qattiq moylovchi materiallar vakuumda qanday xususiyatga ega?
+A) Kam gazlanadi
+B) Ko'p gaz chiqaradi
+C) Gaz chiqarmaydi
+D) Gaz hosil qiladi
+TOʻGʻRI JAVOB: Kam gazlanadi
+
+BOSQICH 8 | SAVOL 154: O'z-o'zini moylovchi materiallarning asosiy xususiyati nima?
+A) Moyni uzoq saqlab turish va asta-sekin ajratib berish
+B) Faqat issiqlik o'tkazish
+C) Faqat sovutish
+D) Faqat rang berish va asta-sekin ajratib berish jarayonida
+TOʻGʻRI JAVOB: Moyni uzoq saqlab turish va asta-sekin ajratib berish
+
+BOSQICH 8 | SAVOL 155: Moyning asosiy ko'rsatkichlaridan biri deb nimaga aytiladi?
+A) Qovushqoqligi va qovushqoqlik indeksiga
+B) Faqat rangiga
+C) Faqat zichligiga
+D) Faqat haroratiga va qovushqoqlik indeksiga
+TOʻGʻRI JAVOB: Qovushqoqligi va qovushqoqlik indeksiga
+
+BOSQICH 8 | SAVOL 156: Konstruktiv usullar asosan qachon qo'llaniladi?
+A) Loyihalash davrida
+B) Faqat ta'mirlashda
+C) Faqat ishlab chiqarishda
+D) Faqat foydalanishda
+TOʻGʻRI JAVOB: Loyihalash davrida
+
+BOSQICH 8 | SAVOL 157: Detal shaklini qulaylashtirishda yuklama qanday taqsimlanishi kerak?
+A) Teng va tekis
+B) Faqat bir joyda
+C) Faqat chetlarida
+D) Hech qanday talab yo'q
+TOʻGʻRI JAVOB: Teng va tekis
+
+BOSQICH 8 | SAVOL 158: Texnologik usullarning asosiy maqsadi nima?
+A) Sirtning qattiqligi va zichligini oshirish
+B) Faqat shakl o'zgartirish
+C) Faqat rang berish
+D) Faqat og'irlikni kamaytirish hamda kuchini kamaytirish
+TOʻGʻRI JAVOB: Sirtning qattiqligi va zichligini oshirish
+
+BOSQICH 8 | SAVOL 159: Qirqib ishlashda g'adir-budurlik qaysi yo'nalishda bo'lishi kerak?
+A) Ishqalanish tezligi yo'nalishida
+B) Ishqalanish tezligi teskarislarida
+C) Faqat aylana bo'ylab
+D) Yo'nalishga bog'liq emas
+TOʻGʻRI JAVOB: Ishqalanish tezligi yo'nalishida
+
+BOSQICH 8 | SAVOL 160: Kimyoviy-termik usullarga kiradigan jarayonlar?
+A) Toblash, sementitlash, azotlash, borlash
+B) Faqat xromlash
+C) Faqat plazma purkash va payvandlash jarayonlari
+D) Faqat ultratovush
+TOʻGʻRI JAVOB: Toblash, sementitlash, azotlash, borlash
+
+BOSQICH 9 | SAVOL 161: Yeyilishga bardosh qoplamalarga misol emas?
+A) Oddiy bo'yash
+B) Xromlash
+C) Oksidlash
+D) Kompozitsion polimer qoplamalar
+TOʻGʻRI JAVOB: Oddiy bo'yash
+
+BOSQICH 9 | SAVOL 162: O'ta yuqori tezlikda ishqalanishning asosiy xususiyati nima?
+A) Issiqlik jism ichiga o'tib ulgurmaydi, sirt qatlami qizib ketadi
+B) Harorat juda sekin ortadi
+C) Ishqalanish koeffitsienti pasayadi hamda moylovchi material ortadi
+D) Yeyilish butunlay to'xtaydi
+TOʻGʻRI JAVOB: Issiqlik jism ichiga o'tib ulgurmaydi, sirt qatlami qizib ketadi
+
+BOSQICH 9 | SAVOL 163: O'ta yuqori tezlikli juftliklarda qanday materiallar ishlatiladi?
+A) Volfram, molibden, xrom, qattiq po'lat va cho'yanlar
+B) Faqat plastmassa
+C) Faqat babbit
+D) Rezinaga qo'shimcha yuza hosil qilish orqali yumshatiladi
+TOʻGʻRI JAVOB: Volfram, molibden, xrom, qattiq po'lat va cho'yanlar
+
+BOSQICH 9 | SAVOL 164: Yeyilishni kompensatsiya qilishning eng ilg'or turi qaysi?
+A) Avtokompensatsiya
+B) Qo'l bilan
+C) Faqat ta'mir o'lchami
+D) Faqat qo'shimcha yuza
+TOʻGʻRI JAVOB: Avtokompensatsiya
+
+BOSQICH 9 | SAVOL 165: Yeyilishga bardoshlikni oshirishda texnik qarovning o'rni qanday?
+A) Asosiy o'rin tutadi
+B) Hech qanday o'rin yo'q
+C) Faqat ikkinchi darajali
+D) Faqat oxirgi bosqichda
+TOʻGʻRI JAVOB: Asosiy o'rin tutadi
+
+BOSQICH 9 | SAVOL 166: Konstruktiv usullarning eng birinchisi nima?
+A) Tribotexnik hisob-kitoblar
+B) Yeyilish kompensatsiyasi
+C) Abraziv himoyasi
+D) Haroratni pasaytirish jarayoni
+TOʻGʻRI JAVOB: Tribotexnik hisob-kitoblar
+
+BOSQICH 9 | SAVOL 167: Xromlash va nikellash qaysi guruhga kiradi?
+A) Yeyilishga bardosh qoplamalar
+B) Termik usullar
+C) Plastik deformatsiya va ichki yonuv
+D) Faqat bo'yash
+TOʻGʻRI JAVOB: Yeyilishga bardosh qoplamalar
+
+BOSQICH 9 | SAVOL 168: Maxsus sharoitlarda yeyilishga bardoshlikni oshirishning eng muhim omillaridan biri nima?
+A) O'z vaqtida texnik qarov va joriy ta'mir
+B) Faqat material tanlash
+C) Faqat haroratni oshirish davrida muzlatish
+D) Faqat abraziv qo'shish
+TOʻGʻRI JAVOB: O'z vaqtida texnik qarov va joriy ta'mir
+
+BOSQICH 9 | SAVOL 169: Yeyilishga bardoshlikni oshirishning asosiy ikkita yo'nalishi nimalar?
+A) Konstruktiv va texnologik usullar
+B) Faqat konstruktiv usullar
+C) Faqat texnologik usullar yordamida
+D) Ta'mir usullari
+TOʻGʻRI JAVOB: Konstruktiv va texnologik usullar
+
+BOSQICH 9 | SAVOL 170: Tribotexnik hisob-kitoblarda nima aniqlanadi?
+A) Chegaraviy yeyilish miqdori
+B) Rangbaranglikni hosil qilish hisobiga
+C) Faqat massa
+D) Faqat narx
+TOʻGʻRI JAVOB: Chegaraviy yeyilish miqdori
+
+BOSQICH 9 | SAVOL 171: Texnologik usullarning asosiy maqsadi nima?
+A) Sirt qattiqligi va zichligini oshirish
+B) Shakl o'zgartirish
+C) Og'irlikni kamaytirish
+D) Rang berish va nursizlantirish orqali
+TOʻGʻRI JAVOB: Sirt qattiqligi va zichligini oshirish
+
+BOSQICH 9 | SAVOL 172: G'adir-budurlik chiziqlari qaysi yo'nalishda bo'lishi kerak?
+A) Ishqalanish tezligi yo'nalishida
+B) Ishqalanish tezligiga teskari harakatda
+C) Faqat aylana bo'ylab
+D) Yo'nalish muhim emas
+TOʻGʻRI JAVOB: Ishqalanish tezligi yo'nalishida
+
+BOSQICH 9 | SAVOL 173: Yeyilishga bardosh qoplamalarga misol?
+A) Xromlash
+B) Oddiy bo'yoq
+C) Oddiy yog'lash
+D) Faqat silliqlash
+TOʻGʻRI JAVOB: Xromlash
+
+BOSQICH 9 | SAVOL 174: O'ta yuqori tezlikdagi ishqalanish (90 m/s dan yuqori) qayerda uchraydi?
+A) Aviatsiya va raketa texnikasida
+B) Oddiy avtomobillarda
+C) Oddiy stanoklarda
+D) Qo'l asboblarida va qo'l soatlarida
+TOʻGʻRI JAVOB: Aviatsiya va raketa texnikasida
+
+BOSQICH 9 | SAVOL 175: O'ta yuqori tezlikda issiqlik nima qiladi?
+A) Jism ichiga o'tib ulgurmaydi
+B) Jism ichiga o'tib ulguradi
+C) Butunlay sovutiladi
+D) Hech qanday ta'sir qilmaydi
+TOʻGʻRI JAVOB: Jism ichiga o'tib ulgurmaydi
+
+BOSQICH 9 | SAVOL 176: O'ta yuqori tezlikda yeyilish jadalligi nimaga ko'proq bog'liq?
+A) Asosan tezlikka
+B) Faqat bosimga
+C) Faqat haroratga
+D) Moyga
+TOʻGʻRI JAVOB: Asosan tezlikka
+
+BOSQICH 9 | SAVOL 177: Plazma metallash qaysi usulga kiradi?
+A) Eritib qoplash
+B) Plastik deformatsiya
+C) Kimyoviy-termik
+D) Qirqib ishlash
+TOʻGʻRI JAVOB: Eritib qoplash
+
+BOSQICH 9 | SAVOL 178: Sementitlash qaysi guruhga kiradi?
+A) Kimyoviy-termik usullar
+B) Eritib qoplash
+C) Plastik deformatsiya asosida
+D) Qirqib ishlash
+TOʻGʻRI JAVOB: Kimyoviy-termik usullar
+
+BOSQICH 9 | SAVOL 179: Xromlash qaysi guruhga kiradi?
+A) Yeyilishga bardosh qoplamalar
+B) Termik usullar
+C) Plastik deformatsiya jarayonida
+D) Qirqib ishlash
+TOʻGʻRI JAVOB: Yeyilishga bardosh qoplamalar
+
+BOSQICH 9 | SAVOL 180: Ishqalanish zonasidagi haroratni kamaytirish qaysi usulga kiradi?
+A) Ishqalanish sharoitini yaxshilash
+B) texnologik ishqalanish turiga kiradi
+C) Faqat material tanlash
+D) Faqat kompensatsiya
+TOʻGʻRI JAVOB: Ishqalanish sharoitini yaxshilash
+
+BOSQICH 10 | SAVOL 181: O'ta yuqori tezlikda ishqalanish koeffitsienti qanday o'zgaradi?
+A) Ortadi
+B) Kamayadi
+C) O'zgarmaydi
+D) Nolga tushadi
+TOʻGʻRI JAVOB: Ortadi
+
+BOSQICH 10 | SAVOL 182: Detallar yeyilishini bir xil qilishning maqsadi nima?
+A) Har xil yeyilishni yo'qotish
+B) Bitta detalni tez yeyiltirish asosida
+C) Og'irlikni oshirish
+D) Shaklni buzish
+TOʻGʻRI JAVOB: Har xil yeyilishni yo'qotish
+
+BOSQICH 10 | SAVOL 183: Detallarning yuzasi qanday tuzilishga ega?
+A) notekis va g'adir-budirliklar
+B) tekst
+C) chuqurliklar
+D) shakl noto'g'riligi asosida bajariladi
+TOʻGʻRI JAVOB: notekis va g'adir-budirliklar
+
+BOSQICH 10 | SAVOL 184: Sirt g'adir-budurliklari qanday hosil bo'ladi?
+A) detalga mexanik ishlov berishda
+B) detalni tozalashda
+C) detalni o'lchashda
+D) detalni olishda va qo'yishda bilinadi
+TOʻGʻRI JAVOB: detalga mexanik ishlov berishda
+
+BOSQICH 10 | SAVOL 185: Temperaturaning ishqalanish koeffitsientiga ta'siri?
+A) qattiqlikka bog'liq
+B) hajmga bog'liq
+C) uzunlikka bog'liq
+D) ta'siri yo'q
+TOʻGʻRI JAVOB: qattiqlikka bog'liq
+
+BOSQICH 10 | SAVOL 186: Harakat tezligi ishqalanish koeffitsientiga ta'siri?
+A) temperaturaga bog'liq
+B) bosimga bog'liq
+C) hajmga bog'liq holatda
+D) ta'siri yo'q
+TOʻGʻRI JAVOB: temperaturaga bog'liq
+
+BOSQICH 10 | SAVOL 187: Yeyilish turlari?
+A) mexanik, korrozion-mexanik, elektro-errozion
+B) mexanik, korrozion, tez yeyilish
+C) molekulyar
+D) moyli yeyilish va moy qovushqoqligi hisobiga
+TOʻGʻRI JAVOB: mexanik, korrozion-mexanik, elektro-errozion
+
+BOSQICH 10 | SAVOL 188: Mexanik yeyilish turlari?
+A) toliqib yeyilish, abraziv yeyilish
+B) murakkab
+C) kam va ko'p
+D) oddiy yeyilish, tez-tez yeyilish
+TOʻGʻRI JAVOB: toliqib yeyilish, abraziv yeyilish
+
+BOSQICH 10 | SAVOL 189: Material ta'siri yeyilishga?
+A) qattiqlik
+B) qisman
+C) o'rtacha
+D) kamayadi
+TOʻGʻRI JAVOB: qattiqlik
+
+BOSQICH 10 | SAVOL 190: Normal yukning yeyilishga ta'siri?
+A) to'g'ri proporsional
+B) qisman
+C) o'rtacha
+D) ta'siri yo'q bo'lishi mumkin
+TOʻGʻRI JAVOB: to'g'ri proporsional
+
+BOSQICH 10 | SAVOL 191: Tezlikning yeyilishga ta'siri?
+A) temperatura orqali
+B) kichik
+C) o'rtacha
+D) ta'siri yo'q bo'lishi mumkin
+TOʻGʻRI JAVOB: temperatura orqali
+
+BOSQICH 10 | SAVOL 192: Qaysi ishqalanishda yeyilish katta?
+A) quruq ishqalanishda
+B) qisman
+C) moyli ishqalanishda
+D) katta
+TOʻGʻRI JAVOB: quruq ishqalanishda
+
+BOSQICH 10 | SAVOL 193: Yeyilish ko'rsatkichlari?
+A) miqdori, tezligi, jadalligi
+B) kattaligi, bir-butunligi asosida
+C) miqdori
+D) hajmi
+TOʻGʻRI JAVOB: miqdori, tezligi, jadalligi
+
+BOSQICH 10 | SAVOL 194: Po'lat yeyilishga chidamliligi?
+A) mexanik xossalariga
+B) kattaligiga
+C) fizik xossalariga
+D) strukturasiga bog'liq
+TOʻGʻRI JAVOB: mexanik xossalariga
+
+BOSQICH 10 | SAVOL 195: G'adir-budurlik ta'siri yeyilishga?
+A) boshlang'ich g'adir-budurlik katta ta'sir qiladi
+B) qisman g'adir-budurlik
+C) o'rtacha g'adir-budurlik
+D) g'adir-budurlik ta'siri yo'q bo'lishi mumkin ekan
+TOʻGʻRI JAVOB: boshlang'ich g'adir-budurlik katta ta'sir qiladi
+
+BOSQICH 10 | SAVOL 196: Plastik moylovchi materiallar?
+A) solidol, siatim
+B) grafit, nigrol
+C) nigrol, litol
+D) grafat, polimer
+TOʻGʻRI JAVOB: solidol, siatim
+
+BOSQICH 10 | SAVOL 197: Qattiq moylovchilar?
+A) grafit, molibden sulfidi
+B) grafit, litol
+C) nigrol, polimer
+D) solidol, grafit, shampun
+TOʻGʻRI JAVOB: grafit, molibden sulfidi
+
+BOSQICH 10 | SAVOL 198: Abraziv nima?
+A) o'ta qattiq chang
+B) yumshoq jismlar
+C) plastiklar
+D) metallar
+TOʻGʻRI JAVOB: o'ta qattiq chang
+
+BOSQICH 10 | SAVOL 199: Dumalab ishqalanishda yeyilish?
+A) bosqichma-bosqich
+B) tez
+C) o'rtacha holida ta'sir qiladi
+D) ta'siri yo'q
+TOʻGʻRI JAVOB: bosqichma-bosqich
+
+BOSQICH 10 | SAVOL 200: Moylovchi materialning roli?
+A) katta
+B) kichik
+C) o'rta
+D) ta'siri yo'q
+TOʻGʻRI JAVOB: katta
+
+BOSQICH 11 | SAVOL 201: Moylovchi material turlari?
+A) gazsimon, suyuq, qattiq
+B) yumshoq
+C) suyuq
+D) qattiq chang orqali ko'payadi
+TOʻGʻRI JAVOB: gazsimon, suyuq, qattiq
+
+BOSQICH 11 | SAVOL 202: Moylash mexanizmi?
+A) ichki bosim hosil qilib yuzalarni ajratadi
+B) qattiqlikni kamaytiradi
+C) qovushqoqlikni kamaytiradi asosida yeyilish kamayadi
+D) yuzani silliqlaydi
+TOʻGʻRI JAVOB: ichki bosim hosil qilib yuzalarni ajratadi
+
+BOSQICH 11 | SAVOL 203: Moy qo'shimchalari?
+A) antifriksion, antikorrozion, yeyilishga qarshi
+B) suyultiruvchi
+C) temir, polimer
+D) polimer, keramika, temir, ruda, ko'mirlarning turlari
+TOʻGʻRI JAVOB: antifriksion, antikorrozion, yeyilishga qarshi
+
+BOSQICH 11 | SAVOL 204: Polimerlar?
+A) sintetik materiallar
+B) keramik materiallar
+C) metall-keramika
+D) metall-qog'oz aralashmasi
+TOʻGʻRI JAVOB: sintetik materiallar
+
+BOSQICH 11 | SAVOL 205: Ishqalanuvchi juftlik materiali tanlovi?
+A) tribotexnik xossalar
+B) fizik mexanik xossalar
+C) o'lcham
+D) qattiqlik
+TOʻGʻRI JAVOB: tribotexnik xossalar
+
+BOSQICH 11 | SAVOL 206: Friksion nima?
+A) ishqalanishi katta material
+B) kam ishqalanadigan material
+C) metall va nometallar
+D) po'latlar
+TOʻGʻRI JAVOB: ishqalanishi katta material
+
+BOSQICH 11 | SAVOL 207: Friksion materiallarga talablar?
+A) temperatura va yeyilishga bardoshlilik
+B) buralishga chidam
+C) temperatura bardoshlilik
+D) siqilish
+TOʻGʻRI JAVOB: temperatura va yeyilishga bardoshlilik
+
+BOSQICH 11 | SAVOL 208: Abraziv yeyilish turlari?
+A) gaz, gidroabraziv
+B) katta-kichik
+C) tez-sekin
+D) gaz-abraziv, karrozion
+TOʻGʻRI JAVOB: gaz, gidroabraziv
+
+BOSQICH 11 | SAVOL 209: Abraziv yeyilish nimaga bog'liq?
+A) abraziv turi, soni, shakliga
+B) temperaturaga
+C) nagruzkaga
+D) nagruzka va tezlikka bo'liq holda o'zgaradi
+TOʻGʻRI JAVOB: abraziv turi, soni, shakliga
+
+BOSQICH 11 | SAVOL 210: Gidro va gaz abraziv yeyilish?
+A) gaz va suyuqlik oqimi bilan
+B) gaz va suyuqliksiz
+C) suyuqlik ta'sirida
+D) gaz ta'sirida
+TOʻGʻRI JAVOB: gaz va suyuqlik oqimi bilan
+
+BOSQICH 11 | SAVOL 211: Po'lat va cho'yan chidamliligi nimaga bog'liq?
+A) struktura va tarkib
+B) qattiqlik
+C) harorat
+D) nagruzka ortganda yeyilish kamayadi
+TOʻGʻRI JAVOB: struktura va tarkib
+
+BOSQICH 11 | SAVOL 212: Antifriksion materiallar?
+A) kam ishqalanadigan
+B) nagruzkaga chidamli
+C) katta ishqalanadigan
+D) ishqalanmaydigan
+TOʻGʻRI JAVOB: kam ishqalanadigan
+
+BOSQICH 11 | SAVOL 213: Cho'yan chidamliligi nimaga bog'liq?
+A) struktura
+B) qattiqlik
+C) fizik xossalar
+D) mexanik xossalar
+TOʻGʻRI JAVOB: struktura
+
+BOSQICH 11 | SAVOL 214: Ishqalanish nima?
+A) nisbiy siljishga qarshilik
+B) ikki jism harakatida elektr hosil bo'lishi
+C) o'zaro ta'sir
+D) tinch holat
+TOʻGʻRI JAVOB: nisbiy siljishga qarshilik
+
+BOSQICH 11 | SAVOL 215: Tashqi va ichki ishqalanish farqi?
+A) nisbiy harakat
+B) miqdori
+C) ko'rinishga qarab o'zgaradi
+D) farqi yo'q
+TOʻGʻRI JAVOB: nisbiy harakat
+
+BOSQICH 11 | SAVOL 216: Ishqalanish koeffitsienti nima?
+A) ishqalanish kuchi / normal kuch
+B) ishqalanish kuchi / yuza kichikligida ko'p
+C) tinch ishqalanish
+D) tebranish
+TOʻGʻRI JAVOB: ishqalanish kuchi / normal kuch
+
+BOSQICH 11 | SAVOL 217: F = fN formulasini kim yaratgan?
+A) Amonton 1699
+B) Da Vinchi 1700
+C) Fradey 1800
+D) Kulon 1780
+TOʻGʻRI JAVOB: Amonton 1699
+
+BOSQICH 11 | SAVOL 218: Moslashgan g'adir-budurlik?
+A) moslashgan
+B) boshlang'ich
+C) moslashgandan keyin
+D) o'rtacha
+TOʻGʻRI JAVOB: moslashgan
